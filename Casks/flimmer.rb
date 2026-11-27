@@ -1,6 +1,6 @@
 cask "flimmer" do
-  version "0.5.44"
-  sha256 "d4ffb9abc8b495e5480e1d7c44d22dfe0b883b54628e071a4e28c62dc1d9af09"
+  version "0.5.45"
+  sha256 "aa61f8ef27ef916be1d24d6a52b1d3d9407f9244519174950faffe1b1f1189ae"
 
   url "https://github.com/mhd6271/flimmer-releases/releases/download/v#{version}/Flimmer-#{version}-macOS-arm64.zip"
   name "MM Alternative Videoplayer"
